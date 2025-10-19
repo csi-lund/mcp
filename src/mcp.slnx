@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/mcp.slnx/" />
+  <Folder Name="/mcp.slnx/.config/">
+    <File Path="Directory.Packages.props" />
+    <File Path="..\.editorconfig" />
+    <File Path="..\.gitignore" />
+    <File Path="..\README.md" />
+  </Folder>
+  <Folder Name="/mcp.slnx/.workflows/" />
+  <Folder Name="/mcp.slnx/src/">
+    <Project Path="api\api.csproj" Type="Classic C#" />
+  </Folder>
+</Solution>
